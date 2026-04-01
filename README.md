@@ -1,4 +1,5 @@
-# Bhoomika Ganapuram..
+## 👋 Welcome to my profile
+# Bhoomika Ganapuram
 👋 Hi, I'm Bhoomika — a CS grad student at Santa Clara University (MS, 2027, GPA: 3.85) with a Bachelor's in CS from Osmania University, India.
 
 💡 I'm a full-stack engineer and AI/ML enthusiast who loves building products that solve real problems — whether that's an AI navigation app for the visually impaired or an agentic dermatology assistant.
