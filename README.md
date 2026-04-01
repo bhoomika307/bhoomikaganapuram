@@ -26,5 +26,7 @@
 - Won multiple college-level hackathons & coding competitions
 - MUN delegate — WHO conferences, representing global public health policy
 
+New GitHub Repository: https://github.com/bganapuram-spec
+
 📍 Based in California | Open to SWE & AI/ML internships/full-time roles
 📬 bhoomikaganapuram@gmail.com
